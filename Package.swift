@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CErika",
-            url: "https://github.com/AimesSoft/liberika/releases/download/v0.3.9/erika-swift-core-0.3.9.xcframework.zip",
-            checksum: "04b0d5d26282e6e4f6e839ffcfedbb73e23eb7a2da5497c111e83c0ca7401e09"
+            url: "https://github.com/AimesSoft/liberika/releases/download/v0.4.0/erika-swift-core-0.4.0.xcframework.zip",
+            checksum: "e3a49323c38e5dc6bf0cf181f43cfe8ebda3abedb45f0334bbe951adaaa50443"
         ),
         .target(
             name: "Erika",
